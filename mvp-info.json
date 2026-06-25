@@ -1,0 +1,19 @@
+{
+  "name": "Americas Technician Services — Laravel Rebuild",
+  "slug": "americas-technician-services-laravel-rebuild",
+  "created_at": "2026-06-25T09:41:35.293Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://americas-technician-services-laravel-rebuild-web.onrender.com",
+    "backend_prod": "https://americas-technician-services-laravel-rebuild-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
